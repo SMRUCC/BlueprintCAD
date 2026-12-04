@@ -1,4 +1,5 @@
 ﻿Imports System.Xml.Serialization
+Imports SMRUCC.genomics.ComponentModel.Annotation
 Imports SMRUCC.genomics.GCModeller.Assembly.GCMarkupLanguage.v2
 
 Public Class CellData
@@ -37,7 +38,7 @@ Public Class CellData
 
     <XmlAttribute> Public Property ncbi_taxid As UInteger
 
-    Public Property traits As String()
+    Public Property traits As PhenotypeTrait()
 
     Sub New()
     End Sub
